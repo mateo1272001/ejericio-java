@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: java-exercise
+
+  datasource:
+    url: ${DATASOURCE_URL}
+    username: ${DATASOURCE_USER_NAME}
+    password: ${DATASOURCE_PASSWORD}
+
+hibernate:
+  dialect: org.hibernate.dialect.MySQLDialect
+  hbm2ddl:
+    auto: update
+  show_sql: true
+  format_sql: true
+
+server:
+  port: 5000
